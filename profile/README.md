@@ -12,6 +12,10 @@ We are not just observers: we are active participants in the spaces where our cl
 ### Latest from At The Gemba
 
 <!-- BLOG-POST-LIST:START -->
+[The Hero’s Journey: a retrospective that looks forward](https://atthegemba.co.uk/p/heros-journey-futurespective)<br>
+[Design Thinking isn&#39;t just for designers: what I&#39;ve learned helping teams identify the right problems](https://atthegemba.co.uk/p/design-thinking-isnt-just-for-designers)<br>
+[Get started with OKRs: what I&#39;ve learned helping teams connect work to strategy](https://atthegemba.co.uk/p/get-started-with-okrs)<br>
+
 <!-- BLOG-POST-LIST:END -->
 
 [gembagroup.co.uk](https://www.gembagroup.co.uk/) · [At The Gemba](https://atthegemba.co.uk/) · [LinkedIn](https://www.linkedin.com/company/gemba-group) · [hello@gembagroup.co.uk](mailto:hello@gembagroup.co.uk)
