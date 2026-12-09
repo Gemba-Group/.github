@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.gembagroup.co.uk/"><img src="https://raw.githubusercontent.com/Gemba-Group/.github/main/profile/banner.svg" alt="Gemba Group. Illuminating the unknown." width="100%"></a>
+<a href="https://www.gembagroup.co.uk/"><img src="banner.svg" alt="Gemba Group. Illuminating the unknown." width="100%"></a>
 
 Gemba Group is a boutique agile consultancy and your guide to digital transformation.
 
